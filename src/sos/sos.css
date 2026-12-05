@@ -1,0 +1,162 @@
+.sos-layout {
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  gap: 18px;
+}
+.sos-field {
+  padding: 16px;
+  background: radial-gradient(ellipse at center, #253541, #101b24 68%);
+}
+.sos-field-top,
+.sos-kicker,
+.sos-phone-top,
+.sos-phone-top span,
+.sos-phone-brand,
+.sos-phone-readout,
+.sos-message-title,
+.sos-step,
+.sos-receipt div {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+.sos-phone {
+  position: relative;
+  margin: 32px auto;
+  width: min(245px, 95%);
+  padding: 16px 14px;
+  background: #10181f;
+  border: 5px solid #4b5964;
+  border-radius: 36px;
+  box-shadow: 0 20px 35px #0009;
+  text-align: center;
+}
+.sos-phone-top {
+  justify-content: space-between;
+  font-size: 11px;
+}
+.sos-phone-top i {
+  height: 12px;
+  width: 58px;
+  background: black;
+  border-radius: 9px;
+}
+.sos-phone-brand {
+  justify-content: center;
+  font-weight: bold;
+  margin-top: 24px;
+}
+.sos-phone-caption,
+.sos-phone-bottom {
+  font-size: 12px;
+  color: #b0bac4;
+}
+.sos-ring {
+  display: grid;
+  place-items: center;
+  padding: 29px 0;
+}
+.sos-trigger {
+  border-radius: 50%;
+  width: 145px;
+  height: 145px;
+  justify-content: center;
+  flex-direction: column;
+  background: radial-gradient(circle at 35% 20%, #ff6c50, #c4312d 75%);
+  border: 3px solid #ff8e66;
+  box-shadow:
+    0 0 0 9px #bb433825,
+    0 0 0 17px #bb433816;
+}
+.sos-trigger b {
+  font: 700 44px "Barlow Condensed";
+}
+.sos-trigger small {
+  font-size: 10px;
+}
+.sos-phone-readout {
+  background: #1b2834;
+  text-align: left;
+  padding: 9px;
+  border-radius: 7px;
+}
+.sos-phone-readout span,
+.sos-phone-readout strong,
+.sos-step strong,
+.sos-step small,
+.sos-disclosure strong {
+  display: block;
+}
+.sos-phone-readout span,
+.sos-coords dt {
+  font-size: 10px;
+  color: #9badbb;
+}
+.sos-phone-bottom {
+  margin-top: 15px;
+}
+.sos-home-bar {
+  margin: 18px auto 0;
+  width: 68px;
+  height: 3px;
+  background: #788693;
+  border-radius: 3px;
+}
+.sos-console {
+  display: grid;
+  align-content: start;
+  gap: 12px;
+}
+.sos-card h2 {
+  font-size: 26px;
+}
+.sos-message {
+  padding: 12px 0;
+}
+.sos-message p {
+  margin: 4px 0;
+}
+.sos-steps {
+  padding: 0;
+}
+.sos-step {
+  padding: 9px 0;
+  border-top: 1px solid var(--line);
+}
+.sos-step small {
+  letter-spacing: 0;
+  color: #adbdc9;
+}
+.sos-coords {
+  display: flex;
+  gap: 25px;
+  margin: 15px 0;
+}
+.sos-disclosure {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+.sos-disclosure p {
+  margin: 0;
+}
+.sos-disclosure svg {
+  flex-shrink: 0;
+  color: #ff965e;
+}
+.sos-error {
+  color: #ffb5a5;
+}
+.sos-spin {
+  animation: spin 1s linear infinite;
+}
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@media (max-width: 800px) {
+  .sos-layout {
+    grid-template-columns: 1fr;
+  }
+}

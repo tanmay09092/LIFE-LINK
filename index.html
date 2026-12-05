@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#0a1118" />
+    <title>LIFE-LINK | Emergency Response Platform</title>
+  </head>
+  <body style="margin: 0; background: #0a1118">
+    <div id="root" style="color: #d6e0e7">
+      <p>
+        Opening LIFE-LINK…
+        <a style="color: #ffab81" href="./docs/index.html"
+          >Open the self-contained demo</a
+        >
+      </p>
+    </div>
+    <script>
+      // A downloaded project can launch the bundled demo without a development server.
+      if (location.protocol === "file:")
+        location.replace(
+          new URL("./docs/index.html" + location.hash, location.href),
+        );
+    </script>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
