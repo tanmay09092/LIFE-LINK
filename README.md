@@ -1,6 +1,19 @@
 # LIFE-LINK
 
-[![Visit LIFE-LINK Platform](docs/visit-life-link.png)](docs/PLATFORM.md)
+[![Visit LIFE-LINK Platform](docs/visit-life-link.png)](https://incandescent-cuchufli-623d8a.netlify.app)
+
+**[Open the live training demo](https://incandescent-cuchufli-623d8a.netlify.app)** · [Local setup and platform guide](docs/PLATFORM.md) · [Download the website shortcut](https://github.com/tanmay09092/LIFE-LINK/releases/tag/v1.0.0)
+
+LIFE-LINK is an emergency communication prototype that lets you follow a distress report from a person requesting help to a rescue operator reviewing its location. The hosted training demo runs in your browser. The full local platform uses React, Flask and SQLite to register and review GPS-based test alerts.
+
+## What you can explore
+
+- **Rescue simulation.** Choose a flood, earthquake or network outage. Trigger a training SOS, locate the resident, launch a quadcopter and relay the alert to the command centre.
+- **Drone lab.** Rotate the Three.js aircraft, switch to an exploded view and select one of ten assemblies to learn its purpose.
+- **Command centre.** Select map markers, filter alerts by status or priority, verify reports and resolve incidents.
+- **GPS test handset.** In the full local platform, grant location permission to register a test SOS. A local queue holds unsent reports for retry when the server becomes reachable.
+
+All flights and relay transmissions are simulated. Test alerts stay within LIFE-LINK.
 
 <!-- GENERATED SOURCE LISTINGS -->
 
